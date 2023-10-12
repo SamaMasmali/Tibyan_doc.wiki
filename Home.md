@@ -14,4 +14,4 @@
       > https://github.com/SamaMasmali/Tibyan_doc/wiki/Commen-Errors
 * FQA: 
       > Most commen questions and their answers. 
-      > 
+      >https://github.com/SamaMasmali/Tibyan_doc/wiki/FQA 
