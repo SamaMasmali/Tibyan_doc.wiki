@@ -11,7 +11,7 @@
       > https://github.com/SamaMasmali/Tibyan_doc/wiki/Tutorials
 * Commen Errors: 
       > Explanation of the commen errors and how to deal with them.
-      > 
+      > https://github.com/SamaMasmali/Tibyan_doc/wiki/Commen-Errors
 * FQA: 
-      > Most commen questions and thier answers. 
+      > Most commen questions and their answers. 
       > 
