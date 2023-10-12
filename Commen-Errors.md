@@ -1,1 +1,1 @@
-Commen errors that might face the user while using the app and hoe to solve them.
+Commen errors that might face the user while using the app and how to solve them.
