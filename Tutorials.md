@@ -1,0 +1,1 @@
+The right way to use the app and how to upload files.
