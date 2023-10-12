@@ -7,10 +7,11 @@
       > defining the interfaces and the bottoms.
       > https://github.com/SamaMasmali/Tibyan_doc/wiki/Definition-Of-Interfaces
 * Tutorials: 
-      How to use the app and to upload files in it.
-
+      > How to use the app and to upload files in it.
+      > https://github.com/SamaMasmali/Tibyan_doc/wiki/Tutorials
 * Commen Errors: 
-      Explanation of the commen errors and how to deal with them.
-
+      > Explanation of the commen errors and how to deal with them.
+      > 
 * FQA: 
-      Most commen questions and thier answers. 
+      > Most commen questions and thier answers. 
+      > 
