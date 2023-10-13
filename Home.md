@@ -16,7 +16,7 @@
       
 ***
 
-### [Common errors ](https://github.com/SamaMasmali/Tibyan_doc/wiki/Commen-Errors): 
+### [Common errors ](https://github.com/SamaMasmali/Tibyan_doc/wiki/Common-Errors): 
        Explanation of the common errors and how to deal with them.
 ***
 
