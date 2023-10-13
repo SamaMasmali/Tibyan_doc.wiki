@@ -20,5 +20,5 @@
        Explanation of the common errors and how to deal with them.
 ***
 
-### [FAQ](https://github.com/SamaMasmali/Tibyan_doc/wiki/FQA%20): 
+### [FAQ](https://github.com/SamaMasmali/Tibyan_doc/wiki/FQA): 
        Most common questions and their answers. 
