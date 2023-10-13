@@ -2,7 +2,7 @@
 
 ### Introduction: 
       > The definition of the app and what it does.
-      >> https://github.com/SamaMasmali/Tibyan_doc/wiki/introduction
+      >> 
 
 ***
 
