@@ -6,9 +6,8 @@
 
 ***
 
-### Definition of interfaces: 
+### [Definition of interfaces ](https://github.com/SamaMasmali/Tibyan_doc/wiki/Definition-Of-Interfaces): 
       > defining the interfaces and the bottoms.
-      >> https://github.com/SamaMasmali/Tibyan_doc/wiki/Definition-Of-Interfaces
 ***
 
 ### Tutorials: 
