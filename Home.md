@@ -1,25 +1,24 @@
 # Items 
 
 ### [Introduction ](https://github.com/SamaMasmali/Tibyan_doc/wiki/introduction): 
-      > The definition of the app and what it does.
+       The definition of the app and what it does.
       
 
 ***
 
 ### [Definition of interfaces ](https://github.com/SamaMasmali/Tibyan_doc/wiki/Definition-Of-Interfaces): 
-      > defining the interfaces and the bottoms.
+       defining the interfaces and the bottoms.
+
 ***
 
-### Tutorials: 
-      > How to use the app and to upload files in it.
-      >> https://github.com/SamaMasmali/Tibyan_doc/wiki/Tutorials
+### [Tutorials ](https://github.com/SamaMasmali/Tibyan_doc/wiki/Tutorials): 
+       How to use the app and to upload files in it.
+      
 ***
 
-###  Common Errors: 
-      > Explanation of the common errors and how to deal with them.
-      >> https://github.com/SamaMasmali/Tibyan_doc/wiki/Commen-Errors
+### [Common errors ](https://github.com/SamaMasmali/Tibyan_doc/wiki/Commen-Errors): 
+       Explanation of the common errors and how to deal with them.
 ***
 
-### FQA: 
-      > Most common questions and their answers. 
-      >> https://github.com/SamaMasmali/Tibyan_doc/wiki/FQA 
+### [FAQ](https://github.com/SamaMasmali/Tibyan_doc/wiki/FQA%20): 
+       Most common questions and their answers. 
