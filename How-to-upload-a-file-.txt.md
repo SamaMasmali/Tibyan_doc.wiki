@@ -3,7 +3,7 @@ Check if your sentence syntax is correct or not, detect writing mistakes.
 ***
 
 ### prerequisites
--Upload an existing file from your device 
+- Upload an existing file from your device 
 - Check if the file contains content.
 ***
 
