@@ -14,6 +14,7 @@ Check if your syntax of the sentence is correct or not.
 ***
 
 ### Results
+
 ***
 
 ### Examples
