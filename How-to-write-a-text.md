@@ -8,6 +8,9 @@ Check if your syntax of the sentence is correct or not.
 ***
 
 ### Steps 
+1. Click on type text button.
+2. Type the text you want to be corrected.
+3. Click on detect text button. 
 ***
 
 ### Results
