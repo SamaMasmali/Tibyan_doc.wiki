@@ -14,7 +14,11 @@ Check if your syntax of the sentence is correct or not.
 ***
 
 ### Results
-
+- Accept correction
+- Reject correction 
+> the program will return to the home page.
+- Download file 
+> Download the file containing the corrected text.
 ***
 
 ### Examples
