@@ -21,3 +21,8 @@
 | ---- | ------------------------ |
 | Fales | Use an invalid language. |
 
+***
+
+| True | Click detect text after inserting text. |
+| ---- | ------------------------ |
+| Fales | Click detect text without text. |
