@@ -15,3 +15,9 @@
 
 ❌ Inserting an empty file.
 > ✅ Insert a file that contains text.
+
+***
+| True | Use the Arabic language. |
+| ---- | ------------------------ |
+| Fales | Use an invalid language. |
+
