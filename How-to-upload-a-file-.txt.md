@@ -1,7 +1,10 @@
 ### Summary 
+Check if your sentence syntax is correct or not, detect writing mistakes.
 ***
 
 ### prerequisites
+-Upload an existing file from your device 
+- Check if the file contains content.
 ***
 
 ### Step
@@ -11,6 +14,11 @@
 ***
 
 ### Results
+- Accept correction
+- Reject correction 
+> the program will return to the home page.
+- Download file 
+> Download the file containing the corrected text.
 ***
 
 ### Example 
