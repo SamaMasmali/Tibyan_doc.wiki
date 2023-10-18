@@ -9,7 +9,14 @@ Check if your sentence syntax is correct or not, detect writing mistakes.
 
 ### Step
 1. Click on the upload file button.
-2. Choose the file you want to check.
+2. If you use Windows:
+> a. Click on Home button at the bottom left corner.
+> b. Choose File explorer.
+> c. Enter File name.
+> d. Choose the file you want to check.
+> e. Click on open icon.
+2. Choose desktop.
+5. Click on text 
 3. Click on detect text button. 
 ***
 
