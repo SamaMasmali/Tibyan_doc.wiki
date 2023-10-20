@@ -9,7 +9,7 @@
       
 ***
 
-### Upload a .txt file: 
+### [Upload a .txt file](https://github.com/SamaMasmali/Tibyan_doc/wiki/Upload-a-.txt-file): 
        
 ***
 
