@@ -1,0 +1,11 @@
+## About the software
+‎**تبيان**: Pioneering the Future of Arabic Language Accuracy
+
+writing errors can often go unnoticed, leading to misinterpretations and unclear communications. Introducing "تبيان" – a state-of-the-art application designed specifically to address and correct Arabic writing mistakes and ensuring the purity and accuracy of the Arabic language in your writings, تبيان is your reliable companion. Harnessing advanced linguistic algorithms and a deep understanding of Arabic nuances.
+
+***
+## Background information
+The Arabic language is one of the most important languages. It is spoken by 315 million people around the world. Learning it is so important and the real challenge lies in practicing it without grammatical or syntactical mistakes. In this project, we focused on detecting and correcting Arabic Dual and Plural sentences. Tibyan analyzes each sentence in the text, using Stanford CoreNLP morphological analyzer in order to detect the syntactical mistakes using the Machine-learning approach and then correct the syntactical mistakes. Also, we evaluated the reliability of Tibyan using accuracy.
+
+***
+## Definition of terms and interfaces
