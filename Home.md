@@ -19,7 +19,7 @@
 ### [Error messages](https://github.com/SamaMasmali/Tibyan_doc/wiki/Error-Messeges):
 
 ***
-### Troubleshooting tips:
+### [Troubleshooting tips](https://github.com/SamaMasmali/Tibyan_doc/wiki/troubleshooting-tips):
 
 ***
 ### [FQA](https://github.com/SamaMasmali/Tibyan_doc/wiki/FQA): 
