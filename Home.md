@@ -25,6 +25,6 @@
 ### [FQA](https://github.com/SamaMasmali/Tibyan_doc/wiki/FQA): 
        Most common questions and their answers. 
 ***
-### References:
+### [References](https://github.com/SamaMasmali/Tibyan_doc/wiki/References):
 
 ***
