@@ -4,7 +4,7 @@
        defining the interfaces and the bottoms.
 ***
 
-### Enter a text: 
+### [Enter a text](https://github.com/SamaMasmali/Tibyan_doc/wiki/Enter-a-text): 
        
       
 ***
