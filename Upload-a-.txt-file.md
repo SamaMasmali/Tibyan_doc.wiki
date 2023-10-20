@@ -9,9 +9,8 @@ Check if your sentence syntax is correct or not, detect writing mistakes.
 
 ### Step
 1. Click on the upload file button.
-3. Choose desktop.
-4. Click on text 
-5. Click on detect text button. 
+2. Choose the file you want to check.
+3. Click on detect text button. 
 ***
 
 ### Results
