@@ -16,7 +16,7 @@
 ### [Find a file after saving it ](https://github.com/SamaMasmali/Tibyan_doc/wiki/Find-a-file-after-save):
  
 ***
-### Error messages:
+### [Error messages](https://github.com/SamaMasmali/Tibyan_doc/wiki/Error-Messeges):
 
 ***
 ### Troubleshooting tips:
