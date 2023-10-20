@@ -23,8 +23,10 @@
      correct ways to do tasks.
 ***
 ### [FQA](https://github.com/SamaMasmali/Tibyan_doc/wiki/FQA): 
-       Most common questions and their answers. 
+     Most common questions and their answers. 
 ***
 ### [References](https://github.com/SamaMasmali/Tibyan_doc/wiki/References):
      For professional users.
 ***
+### [Developer page](https://github.com/SamaMasmali/Tibyan_doc/wiki/Developer-page):
+     For the developer 
