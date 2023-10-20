@@ -22,3 +22,4 @@ Check if your syntax of the sentence is correct or not.
 ***
 
 ### Examples
+[Tutorial](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5879840378894421953.mp4)
