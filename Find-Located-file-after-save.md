@@ -16,5 +16,5 @@ Find your file in your device after downloading.
 
 #### For Mac users:
 1. Click on Finder.
-2.Enter the name of the file in "search" bar.
-3.Double Click on the file to open it.
+2. Enter the name of the file in "search" bar.
+3. Double Click on the file to open it.
