@@ -21,4 +21,6 @@ Check if your sentence syntax is correct or not, detect writing mistakes.
 > Download the file containing the corrected text.
 ***
 
-### Example 
+### Example:
+[<img src="https://img.youtube.com/vi/<https://youtu.be/u6u6iTGPypE?feature=shared>/hqdefault.jpg" width="600" height="300"/>]
+(https://www.youtube.com/embed/<https://youtu.be/u6u6iTGPypE?feature=shared>)
