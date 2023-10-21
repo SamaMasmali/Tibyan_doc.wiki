@@ -15,17 +15,17 @@ To open a page, click on its title.
 ### 4. [Find a file after saving it ](https://github.com/SamaMasmali/Tibyan_doc/wiki/Find-a-file-after-save):
      Find a file on your device after downloading it.
 ***
-### [Error messages](https://github.com/SamaMasmali/Tibyan_doc/wiki/Error-Messeges):
+### 5. [Error messages](https://github.com/SamaMasmali/Tibyan_doc/wiki/Error-Messeges):
      Errors you might face while using the software.
 ***
-### [Troubleshooting tips](https://github.com/SamaMasmali/Tibyan_doc/wiki/troubleshooting-tips):
+### 6. [Troubleshooting tips](https://github.com/SamaMasmali/Tibyan_doc/wiki/troubleshooting-tips):
      correct ways to do tasks.
 ***
-### 5. [FQA](https://github.com/SamaMasmali/Tibyan_doc/wiki/FQA): 
+### 7. [FQA](https://github.com/SamaMasmali/Tibyan_doc/wiki/FQA): 
      Most common questions and their answers. 
 ***
-### 6. [References](https://github.com/SamaMasmali/Tibyan_doc/wiki/References):
+### 8. [References](https://github.com/SamaMasmali/Tibyan_doc/wiki/References):
      For professional users.
 ***
-### 7. [Developer page](https://github.com/SamaMasmali/Tibyan_doc/wiki/Developer-page):
+### 9. [Developer page](https://github.com/SamaMasmali/Tibyan_doc/wiki/Developer-page):
      For the developer 
