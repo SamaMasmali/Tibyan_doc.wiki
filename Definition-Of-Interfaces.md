@@ -3,7 +3,7 @@
 
 ## The sequence of Tibyan interfaces 
 ### 1. The startup Screen 
-![1st interface](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063641_121.jpg)
+![1st interface](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5882092179164348266_121.jpg)
 ***
 
 ### 2.Ways of adding text
