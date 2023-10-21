@@ -1,6 +1,4 @@
-Steps on how the software will work.
-Describe the last diagram.
-1. User clicks on detect text button
+User clicks on detect text button
 * If the field is empty:
 > Print an Error message " please enter a text".
 * Else:
@@ -13,3 +11,7 @@ Describe the last diagram.
 > > 5. correct the mistakes.
 > * Else:
 > Print an error message "Please enter an Arabic language".
+***
+
+## When program detects and corrects the Arabic text.
+![Developer page smart art](0a8cd154-816e-4389-98cf-5276273e5e24.jpeg)
