@@ -14,4 +14,4 @@ User clicks on detect text button
 ***
 
 ## When program detects and corrects the Arabic text.
-![Developer page smart art](0a8cd154-816e-4389-98cf-5276273e5e24.jpeg)
+![Developer page smart art](https://github.com/SamaMasmali/Tibyan_doc/blob/main/0a8cd154-816e-4389-98cf-5276273e5e24.jpeg)
