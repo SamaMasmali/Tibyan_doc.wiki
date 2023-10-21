@@ -8,6 +8,8 @@ writing errors can often go unnoticed, leading to misinterpretations and unclear
 The Arabic language is one of the most important languages. It is spoken by 315 million people around the world. Learning it is so important and the real challenge lies in practicing it without grammatical or syntactical mistakes. In this project, we focused on detecting and correcting Arabic Dual and Plural sentences. Tibyan analyzes each sentence in the text, using Stanford CoreNLP morphological analyzer in order to detect the syntactical mistakes using the Machine-learning approach and then correct the syntactical mistakes. Also, we evaluated the reliability of Tibyan using accuracy.
 
 ***
+## Commands:
+***
 ## Definition of terms and interfaces
 ![reference info](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5882092179164348356_121.jpg)
 
