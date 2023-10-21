@@ -9,6 +9,9 @@ The Arabic language is one of the most important languages. It is spoken by 315 
 
 ***
 ## Commands:
+[The program procedures](https://github.com/SamaMasmali/Tibyan_doc/wiki/Developer-Page) for developers 
+
+
 ***
 ## Definition of terms and interfaces
 ![reference info](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5882092179164348356_121.jpg)
