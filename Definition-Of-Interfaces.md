@@ -2,11 +2,18 @@
 )
 
 ## The sequence of Tibyan interfaces 
+### 1. The startup Screen 
 ![1st interface](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063641_121.jpg)
+***
 
+### 2.Ways of adding text
 ![2nd interface](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063643_121.jpg)
+***
 
+### 3. Detecting text page
 ![3rd interface ](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063642_121.jpg)
+***
+
 
 ![4th interface ](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063644_121.jpg)
 
