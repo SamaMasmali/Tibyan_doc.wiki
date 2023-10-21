@@ -22,4 +22,5 @@ Check if your syntax of the sentence is correct or not.
 ***
 
 ### Examples:
-(https://www.youtube.com/embed/<https://youtu.be/u6u6iTGPypE?feature=shared>)
+[<img src="https://img.youtube.com/vi/<https://youtu.be/1i6L1CuteQI?feature=shared>/hqdefault.jpg" width="600" height="300"/>]
+(https://www.youtube.com/embed/<https://youtu.be/1i6L1CuteQI?feature=shared>)
