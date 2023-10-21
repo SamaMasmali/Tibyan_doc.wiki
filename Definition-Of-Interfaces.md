@@ -7,7 +7,7 @@
 ***
 
 ### 2.Ways of adding text
-![2nd interface](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063643_121.jpg)
+![2nd interface](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5882092179164348267_121.jpg)
 ***
 
 ### 3. Detecting text page
