@@ -14,7 +14,9 @@
 ![3rd interface ](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063642_121.jpg)
 ***
 
-
+### 4. Correction page
 ![4th interface ](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063644_121.jpg)
+***
 
+### 5. Correcting acception page 
 ![5th interface](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063645_121.jpg)
