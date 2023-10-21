@@ -22,6 +22,5 @@ Check if your sentence syntax is correct or not, detect writing mistakes.
 ***
 
 ### Example:
-#### [Upload a .txt file video](https://youtu.be/u6u6iTGPypE)
-
-Click on "Upload a .txt file video" to open it.
+- To view an example video, [click here](https://youtu.be/u6u6iTGPypE).
+- To view the image example,
