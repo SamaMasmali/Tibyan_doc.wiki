@@ -1,4 +1,5 @@
-![Tibyan interfaces ](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063662_121.jpg)
+![Tibyan interfaces ](https://github.com/SamaMasmali/Tibyan_doc/blob/main/796709b1-c08a-4fec-aa75-72ffb84d2104.jpeg)
+)
 
 ## The sequence of Tibyan interfaces 
 ![1st interface](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5859310530165063641_121.jpg)
