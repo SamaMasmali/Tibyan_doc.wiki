@@ -22,3 +22,5 @@ Check if your syntax of the sentence is correct or not.
 ***
 
 ### Examples
+[<img src="https://img.youtube.com/vi/<VIDEO_ID>/hqdefault.jpg" width="600" height="300"/>]
+(https://www.youtube.com/embed/<VIDEO_ID>)
