@@ -24,5 +24,6 @@ Check if your sentence syntax is correct or not, detect writing mistakes.
 ### Example:
 [<img src="https://img.youtube.com/vi/<https://youtu.be/u6u6iTGPypE?feature=shared>/hqdefault.jpg" width="600" height="300"/>]
 (https://www.youtube.com/embed/<https://youtu.be/u6u6iTGPypE?feature=shared>)
+#### [Upload a .txt file](https://youtu.be/u6u6iTGPypE)
 
 Click on the link above to view the video.
