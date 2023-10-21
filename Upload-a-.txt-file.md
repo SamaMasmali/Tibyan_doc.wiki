@@ -24,3 +24,5 @@ Check if your sentence syntax is correct or not, detect writing mistakes.
 ### Example:
 [<img src="https://img.youtube.com/vi/<https://youtu.be/u6u6iTGPypE?feature=shared>/hqdefault.jpg" width="600" height="300"/>]
 (https://www.youtube.com/embed/<https://youtu.be/u6u6iTGPypE?feature=shared>)
+
+Click on the link to view the video.
