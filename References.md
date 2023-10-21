@@ -9,7 +9,7 @@ The Arabic language is one of the most important languages. It is spoken by 315 
 
 ***
 ## Definition of terms and interfaces
-![reference info](https://github.com/SamaMasmali/Tibyan_doc/blob/main/ea49b360-f884-49d0-ac43-b6d45d2d9b52.jpeg)
+![reference info](https://github.com/SamaMasmali/Tibyan_doc/blob/main/5882092179164348356_121.jpg)
 
 ***
 ## Support Team
