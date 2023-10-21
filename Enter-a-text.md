@@ -21,6 +21,5 @@ Check if your syntax of the sentence is correct or not.
 > Download the file containing the corrected text.
 ***
 
-### Examples
-[<img src="https://img.youtube.com/vi/<https://youtu.be/u6u6iTGPypE?feature=shared>/hqdefault.jpg" width="600" height="300"/>]
+### Examples:
 (https://www.youtube.com/embed/<https://youtu.be/u6u6iTGPypE?feature=shared>)
